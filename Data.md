@@ -1,5 +1,6 @@
 ## Database
 * baseball.sql database is used, contains baseball statistics from 2007 to 2012.
+* MariaDB.
 
 
 * For this project, following tables were used to build predictors:
