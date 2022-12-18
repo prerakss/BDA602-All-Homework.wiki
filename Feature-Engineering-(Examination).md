@@ -11,9 +11,13 @@ The predictors with one of the lowest p-value:
 * H_total_bases (1.617769e-09)
 * H_rolling_outs_played (4.100483e-09)
 
-## Correlation Table (Pearson's R)
+## Correlation (Pearson's R)
 
 * Highly Correlated predictor pairs: **H_rolling_pitches_thrown** and **A_rolling_pitches_thrown** 
 * Predictor pairs with low correlation: 
+
+## Brute Force Results
+
+* The predictors with highest weigthed mean of response were 
 
 
