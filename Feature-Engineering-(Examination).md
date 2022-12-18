@@ -14,10 +14,10 @@ The predictors with one of the lowest p-value:
 ## Correlation (Pearson's R)
 
 * Highly Correlated predictor pairs: **H_rolling_pitches_thrown** and **A_rolling_pitches_thrown** 
-* Predictor pairs with low correlation: 
+* Predictor pairs with low correlation: **H_rolling_pitches_thrown** and **temperature**
 
 ## Brute Force Results
 
-* The predictors with highest weigthed mean of response were 
+* The predictors with highest weigthed mean of response were **A_rolling_hits** and **H_rolling_pitches_thrown**
 
 
