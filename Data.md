@@ -1,5 +1,13 @@
 ## Database
-* baseball.sql database is used, contains baseball statistics from 2005 to 2012.
+* baseball.sql database is used, contains baseball statistics from 2007 to 2012.
+
+
 * For this project, following tables were used to build predictors:
-> boxscore
-> pitcher_counts
+> * game
+> * boxscore
+> * pitcher_counts
+> * team_batting_counts
+> * boxscore
+> * team_streak
+
+* The response variable is obtained from the `boxscore` table - `case when winner_home_or_away = 'H' then 1 else 0 end as 'HomeTeamWins'`
